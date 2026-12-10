@@ -20,7 +20,7 @@ require (
 	k8s.io/apimachinery v0.37.3
 	k8s.io/utils v0.0.0-20261023123148-ca04ba58ecab
 	kcl-lang.io/cli v0.13.3
-	kcl-lang.io/kcl-go v0.13.3
+	kcl-lang.io/kcl-go v0.13.4
 	kcl-lang.io/kpm v0.13.3
 	kcl-lang.io/krm-kcl v0.13.2
 	oras.land/oras-go/v2 v2.7.1
@@ -85,7 +85,7 @@ require (
 	github.com/docker/go-connections v0.8.2 // indirect
 	github.com/docker/go-units v0.5.0 // indirect
 	github.com/dominikbraun/graph v0.23.0 // indirect
-	github.com/ebitengine/purego v0.11.2 // indirect
+	github.com/ebitengine/purego v0.11.3 // indirect
 	github.com/elliotchance/orderedmap/v2 v2.7.0 // indirect
 	github.com/emicklei/go-restful/v3 v3.13.0 // indirect
 	github.com/emicklei/proto v1.14.3 // indirect
@@ -246,7 +246,7 @@ require (
 	k8s.io/klog/v2 v2.140.0 // indirect
 	k8s.io/kube-openapi v0.0.0-20260721132016-d427ff9ee9ad // indirect
 	kcl-lang.io/kcl-openapi v0.12.1 // indirect
-	kcl-lang.io/lib v0.13.3 // indirect
+	kcl-lang.io/lib v0.13.4 // indirect
 	sigs.k8s.io/controller-runtime v0.25.2 // indirect
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 // indirect
 	sigs.k8s.io/randfill v1.0.0 // indirect
