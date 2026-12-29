@@ -18,7 +18,7 @@ require (
 	google.golang.org/protobuf v1.36.12
 	gopkg.in/yaml.v2 v2.4.0
 	k8s.io/apimachinery v0.37.4
-	k8s.io/utils v0.0.0-20261209134722-0fdc4ec4e9cd
+	k8s.io/utils v0.0.0-20261228143213-df350c747765
 	kcl-lang.io/cli v0.13.3
 	kcl-lang.io/kcl-go v0.13.4
 	kcl-lang.io/kpm v0.13.3
